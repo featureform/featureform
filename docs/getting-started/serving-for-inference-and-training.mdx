@@ -124,4 +124,4 @@ We can optionally include a model name at the time of serving features or traini
 fpf = client.features([("fpf", "quickstart")], {"passenger": "1"}, model="passengers_random_forest")
 ```
 
-Featureform tracks which features and training sets are associated with models registered at serving time. Both `features` and `training_set` methods accept the same optional `model` param, which is typically a string. We can see a list of [models in the dashboard](/getting-started/exploring-the-feature-registry#models) and drill down into a specific model to see the features and/or training sets that are associated with it.
+Featureform tracks which features and training sets are associated with models registered at serving time. Both `features` and `training_set` methods accept the same optional `model` param, which is typically a string. We can see a list of [models in the dashboard](/getting-started/search-monitor-discovery-feature-registry-ui-cli#models) and drill down into a specific model to see the features and/or training sets that are associated with it.

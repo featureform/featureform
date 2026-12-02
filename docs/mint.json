@@ -172,7 +172,6 @@
           {
             "group": "Deployment",
             "pages": [
-              "deployment/local-mode",
               "deployment/quickstart-docker",
               "deployment/kubernetes",
               "deployment/quickstart-aws",
@@ -182,6 +181,12 @@
               "deployment/backup-and-restore"
             ]
           }
+    ],
+    "redirects": [
+      {
+        "source": "/training-offline-stores/:slug",
+        "destination": "/providers/:slug"
+      }
     ],
     "footerSocials":
       {

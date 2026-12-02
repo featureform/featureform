@@ -29,7 +29,7 @@ Once our config file is complete, we can apply it to our Featureform deployment
 featureform apply azure_blob_config.py --host $FEATUREFORM_HOST
 ```
 
-We can re-verify that the provider is created by checking the [Providers tab of the Feature Registry](/getting-started/exploring-the-feature-registry).
+We can re-verify that the provider is created by checking the [Providers tab of the Feature Registry](/getting-started/search-monitor-discovery-feature-registry-ui-cli).
 
 ### Mutable Configuration Fields
 
@@ -39,7 +39,7 @@ We can re-verify that the provider is created by checking the [Providers tab of 
 
 ## Kubernetes Offline Store
 
-[Kubernetes serves as a compute layer](/training-offline-stores/kubernetes) for generating training sets, SQL, and Dataframe transformations. To use Kubernetes, a storage layer to store the results of the computation needs to be specified.
+[Kubernetes serves as a compute layer](/providers/kubernetes) for generating training sets, SQL, and Dataframe transformations. To use Kubernetes, a storage layer to store the results of the computation needs to be specified.
 
 ```bash azure\_blob\_config.py
 import featureform as ff

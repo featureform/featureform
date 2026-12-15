@@ -56,7 +56,7 @@ helm install  featureform/featureform \
 | tlsSecretName     | Will set the name of the TLS secret for the ingress to use if manually adding a certificate.                                                  | "featureform-ca-secret" |
 | k8s_runner_enable | If true, uses a Kubernetes Job to run Featureform jobs. If false, Featureform jobs are run in the coordinator container in a separate thread. | "false"                 |
 | nginx.enabled     | Will install nginx along with Featureform if true.                                                                                            | "true"                  |
-| logging           | Will enable logging fluentbit, loki, and graphana within the cluster.                                                                         | "true"                  |
+| logging           | Will enable logging fluentbit, loki, and grafana within the cluster.                                                                          | "true"                  |
 
 ## Step 3: Domain routing
 

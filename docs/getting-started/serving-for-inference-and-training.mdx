@@ -7,7 +7,7 @@ description: "Once features and training sets are registered, they can be served
 
 When a [feature is defined](/getting-started/defining-features-labels-and-training-sets#registering-features-and-labels), it is materialized into the [inference store](/getting-started/registering-infrastructure-providers#inference-store) associated with the definition. If a feature has a timestamp, only its most recent value is stored in the inference store. It can be thought of as a feature cache for inference time.
 
-To serve a feature we initialize a serving client, specify the names and variants of the features we wish to serve, and provide the [entity](/getting-started/defining-features-labels-and-training-sets#registering-entities) whos feature values to look up. Underneath the hood, Featureform will keep a mapping between a feature's name and variant and the tables that they are actually stored in. This allows user's to stick to the Featureform level of abstraction.
+To serve a feature we initialize a serving client, specify the names and variants of the features we wish to serve, and provide the [entity](/getting-started/defining-features-labels-and-training-sets#registering-entities) whose feature values to look up. Underneath the hood, Featureform will keep a mapping between a feature's name and variant and the tables that they are actually stored in. This allows user's to stick to the Featureform level of abstraction.
 
 ```python
 fpf = client.features([("fpf", "quickstart")], {"passenger": "1"})
